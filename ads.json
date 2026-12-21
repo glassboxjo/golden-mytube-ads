@@ -2,7 +2,7 @@
   "mode": "house",
   "rotate": 20,
   "ads": [
-    { "image": "banners/sample-1.webp", "link": "www.google.com", "weight": 1, "from": "", "to": "" },
+    { "image": "banners/sample-1.webp", "link": "https://google.com", "weight": 1, "from": "", "to": "" },
     { "image": "banners/sample-2.webp", "link": "https://duckduckgo.com", "weight": 1, "from": "", "to": "" }
   ],
   "adsterraPage": "adsterra.html"
