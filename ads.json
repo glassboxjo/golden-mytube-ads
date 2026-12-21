@@ -1,0 +1,9 @@
+{
+  "mode": "house",
+  "rotate": 20,
+  "ads": [
+    { "image": "banners/sample-1.jpg", "link": "", "weight": 1, "from": "", "to": "" },
+    { "image": "banners/sample-2.jpg", "link": "", "weight": 1, "from": "", "to": "" }
+  ],
+  "adsterraPage": "adsterra.html"
+}
