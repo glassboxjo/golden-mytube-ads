@@ -3,7 +3,7 @@
   "rotate": 20,
   "ads": [
     { "image": "banners/sample-1.webp", "link": "", "weight": 0, "from": "", "to": "" },
-    { "image": "banners/sample-2.webp", "link": "", "weight": 0, "from": "", "to": "" }
+    { "image": "banners/sample-2.webp", "link": "", "weight": 10, "from": "", "to": "" }
   ],
   "adsterraPage": "adsterra.html"
 }
