@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "version": "1.5.0",
+  "versionCode": 8,
+  "version": "1.5.1",
   "date": "2026-12-23",
-  "url": "https://github.com/glassboxjo/golden-mytube-ads/releases/download/v1.5.0/Golden-MyTube-1.5.0.apk",
-  "size": 63063954,
-  "notes": "تنزيل الفيديوهات العامة من إنستغرام وفيسبوك وسناب شات، وتحديث التطبيق من داخله."
+  "url": "https://github.com/glassboxjo/golden-mytube-ads/releases/download/v1.5.1/Golden-MyTube-1.5.1.apk",
+  "size": 63063950,
+  "notes": "إصلاح زر الرجوع في صفحة الفيديو."
 }
