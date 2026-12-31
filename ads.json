@@ -1,5 +1,5 @@
 {
-  "mode": "house",
+  "mode": "adsterra",
   "rotate": 20,
   "ads": [
     { "image": "banners/sample-1.webp", "link": "", "weight": 0, "from": "", "to": "" },
