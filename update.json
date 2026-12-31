@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "version": "1.5.1",
-  "date": "2026-12-23",
+  "versionCode": 9,
+  "version": "1.5.2",
+  "date": "2026-12-31",
   "url": "https://github.com/glassboxjo/golden-mytube-ads/releases/latest/download/Golden-MyTube.apk",
-  "size": 63063950,
-  "notes": "إصلاح زر الرجوع في صفحة الفيديو."
+  "size": 62776146,
+  "notes": "تحسين شريط الإعلانات."
 }
